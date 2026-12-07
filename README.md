@@ -6,6 +6,8 @@ Project PCV Stereo Cam Valian Tsaqif Hidayat
 **Nama:** Valian Tsaqif Hidayat
 **NRP:** 5024241070
 
+**NOTE:** Ada beberapa file yang memakai nama "susu" dikarenakan sebelumnya objek yang saya ingin gunakan adalah carton susu namun tidak terdeteksi dengan baik, kemudian saya bingung mau ganti filenya apa aja tanpa merusak alur kode nya, oleh karena itu namanya susu. Mohon maaf atas kebingungannya
+
 Program ini mengukur **tinggi orang** dan **lebar/tinggi objek yang dipegangnya** dalam satuan **sentimeter**, menggunakan video dari stereo camera (dua kamera USB) yang **dikalibrasi sendiri** dengan chessboard. Program hanya memakai **OpenCV dan NumPy**, dan inputnya adalah **video** (bukan foto).
 
 Video rekaman dan video hasil tidak disertakan di repository karena ukurannya besar: https://drive.google.com/drive/folders/1LqEwmPJw1hJZpfPgd0AOqF0LMiP_PZfL?usp=drive_link
